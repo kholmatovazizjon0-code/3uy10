@@ -1,0 +1,3 @@
+Ali, 85
+Aziz, 95
+Bobur, 55
